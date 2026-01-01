@@ -15,11 +15,11 @@
 ## 技術スタック
 
 - **フレームワーク**: Next.js 16 (App Router)
-- **ランタイム**: Bun
+- **ランタイム**: Bun 1.3
 - **言語**: TypeScript
 - **スタイリング**: Tailwind CSS 4
 - **リンター/フォーマッター**: Biome
-- **データベース**: PostgreSQL
+- **データベース**: PostgreSQL 18
 - **ORM**: Drizzle ORM
 
 ## ドキュメントの更新
