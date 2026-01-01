@@ -10,6 +10,7 @@
 | `/api/posts/[id]/reactions` | GET          | リアクション集計を取得                                                                       | 公開                                |
 | `/api/posts/[id]/comments`  | POST         | 閲覧者がコメント送信（`allowComments: true` の投稿のみ。テキスト検証 + レートリミット）      | 公開                                |
 | `/api/posts/[id]/comments`  | GET          | コメント一覧を取得（`allowComments: true` の投稿のみ）                                       | 公開                                |
+| `/api/owner/posts`          | GET          | オーナー管理画面用の全投稿一覧を取得（`visibility` に関わらず `public` と `limited` の両方）  | `OWNER_API_KEY` 必須                |
 
 - Owner 向けエンドポイントは App Router の Route Handlers 内で `verifyOwnerRequest()` を共通化し、ヘッダー `x-owner-token` を検証する
 - タイムライン API は必ず `public` のみを返却し、`limited` は `/api/posts/[id]`（および対応するページ）でのみ参照可能とする
